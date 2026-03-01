@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cámara en Tiempo Real con Django</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; background-color: #f0f2f5; margin-top: 50px; }
+        h1 { color: #333; }
+        .video-container {
+            border: 5px solid #ccc;
+            display: inline-block;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        img { display: block; }
+    </style>
+</head>
+<body>
+    <h1>📸 Stream de Cámara OpenCV</h1>
+    <div class="video-container">
+        <img src="{% url 'video_feed' %}" width="640" height="480">
+    </div>
+</body>
+</html>
